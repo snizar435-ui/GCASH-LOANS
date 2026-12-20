@@ -1,3 +1,7 @@
+document.addEventListener('DOMContentLoaded', function() {
+  document.getElementById('btnEn').addEventListener('click', function(){ setLang('en'); });
+  document.getElementById('btnTl').addEventListener('click', function(){ setLang('tl'); });
+});
 window.showPage = function(id){
   document.querySelectorAll(".page").forEach(function(p){ p.style.display="none"; });
   var el = document.getElementById(id);
